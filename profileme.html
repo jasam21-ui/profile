@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Professional Profile</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background: linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#1c92d2);
+background-size:400% 400%;
+animation:bg 12s ease infinite;
+color:white;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:center;
+gap:35px;
+padding:18px;
+background:rgba(0,0,0,.25);
+backdrop-filter: blur(10px);
+z-index:1000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+position:relative;
+}
+
+nav a::after{
+content:"";
+position:absolute;
+width:0%;
+height:2px;
+bottom:-4px;
+left:0;
+background:#00eaff;
+transition:.3s;
+}
+
+nav a:hover::after{
+width:100%;
+}
+
+section{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:100px 20px;
+}
+
+.card{
+max-width:750px;
+width:90%;
+padding:40px;
+border-radius:20px;
+background:rgba(255,255,255,.08);
+backdrop-filter: blur(15px);
+box-shadow:0 10px 40px rgba(0,0,0,.4);
+text-align:center;
+animation:fade 1s ease;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(40px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+.profile{
+width:160px;
+height:160px;
+border-radius:50%;
+border:4px solid #00eaff;
+margin-bottom:20px;
+object-fit:cover;
+transition:.4s;
+}
+
+.profile:hover{
+transform:scale(1.08);
+box-shadow:0 0 30px #00eaff;
+}
+
+/* TEXT */
+h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+h2{
+color:#00eaff;
+margin-bottom:20px;
+}
+
+p,li{
+font-size:17px;
+line-height:1.6;
+}
+
+ul{
+list-style:none;
+}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+text-align:left;
+margin-top:10px;
+}
+
+footer{
+text-align:center;
+padding:25px;
+background:rgba(0,0,0,.3);
+font-size:14px;
+}
+
+@media(max-width:600px){
+h1{font-size:30px}
+.grid{grid-template-columns:1fr}
+nav{gap:15px;font-size:14px}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#info">Info</a>
+<a href="#education">Education</a>
+<a href="#about">About</a>
+<a href="#likes">Likes</a>
+<a href="#goal">Ambition</a>
+</nav>
+
+<section id="home">
+<div class="card">
+<img src="profile.png" class="profile">
+<h1>Jushtine M. Garcines</h1>
+<p>Future Professional • Dreamer • Achiever</p>
+</div>
+</section>
+
+<section id="info">
+<div class="card">
+<h2>Personal Information</h2>
+<p><b>Age:</b> 19</p>
+<p><b>Address:</b> Bangkal Aguada Ozamiz City</p>
+<p><b>Email:</b> jushtine.garcines@nmsc.edu.ph</p>
+</div>
+</section>
+
+<section id="education">
+<div class="card">
+<h2>Educational Background</h2>
+<ul>
+<li>Elementary — Andrea D. Costonera Elementary School</li>
+<li>High School — Ozamiz City National High School</li>
+<li>Senior High — Misamis University</li>
+<li>College — North Western Mindanao State College</li>
+</ul>
+</div>
+</section>
+
+<section id="about">
+<div class="card">
+<h2>About Me</h2>
+<p>
+I am a motivated and passionate individual who enjoys learning new skills and
+improving myself. I strive to grow academically, professionally, and personally
+while contributing something meaningful to society. 
+</p>
+</div>
+</section>
+
+<section id="likes">
+<div class="card">
+<h2>Likes & Dislikes</h2>
+<div class="grid">
+<div>
+<b>Likes</b>
+<ul>
+<li>Technology</li>
+<li>Music</li>
+<li>Creativity</li>
+<li>Learning</li>
+</ul>
+</div>
+
+<div>
+<b>Dislikes</b>
+<ul>
+<li>Negativity</li>
+<li>Laziness</li>
+<li>Disorganization</li>
+<li>Dishonesty</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section id="goal">
+<div class="card">
+<h2>My Ambition</h2>
+<p>
+My ambition is to become a successful professional in the future and build a stable career. I want to use my knowledge and abilities to support my family and make them proud. Most importantly, I hope to contribute something meaningful to society and inspire others to achieve their dreams.
+</p>
+</div>
+</section>
+
+<footer>
+© 2026 Personal Portfolio | Designed by You
+</footer>
+
+</body>
+</html>
